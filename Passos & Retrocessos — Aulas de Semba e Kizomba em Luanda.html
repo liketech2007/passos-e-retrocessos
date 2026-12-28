@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Passos & Retrocessos — Aulas de Semba e Kizomba em Luanda</title>
+<meta name="claude:search" content="Página de vendas da academia de dança Passos & Retrocessos, em Luanda. Aulas presenciais de semba e kizomba para iniciantes, de segunda a sexta, das 18h30 às 20h30. Tem vídeo do método, depoimentos de alunos, plano mensal e formulário de inscrição que encaminha os candidatos qualificados para o WhatsApp. Semelhante a uma landing page de inscrições de uma escola de dança.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0F1F;--card:#121B38;--soft:#182452;--accent:#8CA3FF;--accent2:#F28A1E;--on-accent2:#1B1200;--gold:#FFC83D;
+  --text:#F6F1E4;--muted:#A9B2CC;--border:rgba(246,241,228,.12);--red:#FF8272;
+  --no:rgba(255,130,114,.1);--yes:rgba(140,163,255,.1);--bar:rgba(10,15,31,.94);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:86px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--soft);z-index:10}
+h1,h2,h3{font-family:'Bricolage Grotesque','Inter',sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.08}
+a{color:inherit;text-decoration:none}
+.container{max-width:640px;margin:0 auto;padding:0 22px}
+section{padding:54px 0}
+.hand{font-family:'Caveat',cursive;font-weight:600}
+
+#ticker{background:var(--soft);border-bottom:1px solid var(--border);overflow:hidden;white-space:nowrap;padding:10px 0;position:sticky;top:env(safe-area-inset-top,0px);z-index:40}
+#ticker .track{display:inline-flex;gap:36px;animation:sl 22s linear infinite}
+#ticker span{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+#ticker span::before{content:"●";font-size:.5rem;color:var(--accent2)}
+@keyframes sl{to{transform:translateX(-50%)}}
+
+.hero{padding:30px 0 36px}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);background:var(--yes);border:1px solid var(--border);padding:6px 14px;border-radius:100px;margin-bottom:20px}
+.video{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#2A47D6,#0F1F73);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-bottom:26px;color:#fff}
+.video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{width:64px;height:64px;border-radius:50%;background:var(--accent2);display:flex;align-items:center;justify-content:center}
+.play::after{content:"";border-left:18px solid var(--on-accent2);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.video .lbl{font-size:.78rem;letter-spacing:.06em;text-align:center;line-height:1.5;opacity:.9}
+h1.headline{font-size:clamp(1.8rem,7vw,2.5rem)}
+.accent{color:var(--accent)}
+.sub{margin-top:16px;font-size:1.02rem;line-height:1.6;color:var(--muted)}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;background:var(--accent2);color:var(--on-accent2);font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.02rem;padding:19px 24px;border-radius:14px;margin-top:26px;transition:transform .15s}
+.cta:active{transform:scale(.98)}
+.prog{margin-top:16px}
+.bar{height:6px;border-radius:100px;background:var(--border);overflow:hidden}
+.bar i{display:block;height:100%;width:80%;background:var(--accent2);border-radius:100px}
+.prog p{margin-top:8px;font-size:.85rem;color:var(--muted);text-align:center}
+.prog b{color:var(--text)}
+.pills{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.pill{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;font-size:.92rem}
+.pill.warn{color:var(--red);font-weight:500}
+
+.eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.title{font-size:clamp(1.5rem,6vw,2rem)}
+.lead{margin-top:14px;color:var(--muted);font-size:1rem;line-height:1.6}
+.banner{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 22px;text-align:center;margin-top:20px}
+.banner .brand{font-size:2rem;color:var(--accent)}
+.flow{margin-top:8px;font-size:.9rem;color:var(--muted);font-weight:500}
+.flow b{color:var(--accent2)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px 22px;margin-top:14px}
+.card .num{font-size:.85rem;font-weight:600;color:var(--accent2);margin-bottom:8px}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem;line-height:1.6}
+
+.chip{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:9px 14px;font-size:.85rem;font-weight:500;margin:20px 0 18px}
+.item{border-left:3px solid var(--accent2);padding-left:18px;margin-bottom:22px}
+.item .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.item .tag{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.item .time{font-size:.72rem;color:var(--muted);background:var(--soft);border-radius:100px;padding:2px 10px}
+.item .pr{font-weight:600;margin-bottom:5px}
+.item p{color:var(--muted);font-size:.94rem;line-height:1.6}
+.item p.pr{color:var(--text)}
+.note{font-size:.9rem;color:var(--muted);line-height:1.6}
+
+.tgrid{display:grid;gap:14px;margin-top:20px}
+.t{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.t q{display:block;quotes:"“" "”";font-size:.98rem;line-height:1.6;margin-bottom:16px}
+.t .who{display:flex;align-items:center;gap:12px;font-size:.85rem;color:var(--muted)}
+.t .who b{display:block;color:var(--text);font-size:.92rem}
+.av{width:44px;height:44px;border-radius:50%;border:1.5px dashed var(--muted);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:.6rem;color:var(--muted)}
+.ph{color:var(--accent);border-bottom:1px dashed var(--accent2)}
+.vid,.shot{border:1.5px dashed var(--muted);border-radius:16px;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:.78rem;color:var(--muted);text-align:center;overflow:hidden}
+.vid{aspect-ratio:16/9}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.shot{aspect-ratio:3/4}
+.vid video,.shot img{width:100%;height:100%;object-fit:cover}
+
+.fit{border-radius:16px;padding:24px 22px;margin-top:16px}
+.fit.no{background:var(--no);border:1px solid rgba(255,130,114,.3)}
+.fit.yes{background:var(--yes);border:1px solid rgba(140,163,255,.3)}
+.fit h4{font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;margin-bottom:12px}
+.fit.no h4 span{color:var(--red)}.fit.yes h4 span{color:var(--accent)}
+.fit ul{list-style:none}
+.fit li{display:flex;gap:12px;font-size:.94rem;line-height:1.6;padding:8px 0}
+.fit.no li b{color:var(--red)}.fit.yes li b{color:var(--accent)}
+
+.deliv{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--border)}
+.deliv:first-child{border-top:1px solid var(--border)}
+.deliv .ico{color:var(--accent2);font-weight:700}
+.deliv h4{font-size:1.02rem;font-weight:600;margin-bottom:4px}
+.deliv p{color:var(--muted);font-size:.9rem;line-height:1.55}
+
+.cost{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px 22px;margin-top:18px}
+.cost div{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:.94rem}
+.cost div:last-child{border:0}
+.cost span{color:var(--red);font-weight:700}
+
+.price{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 22px;text-align:center;margin-top:20px}
+.price .tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--soft);border-radius:100px;padding:6px 14px;margin-bottom:18px}
+.amount{background:var(--soft);border-left:4px solid var(--accent2);border-radius:12px;padding:24px 18px;margin-bottom:6px}
+.amount .v{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(2.2rem,11vw,3rem);color:var(--gold)}
+.amount .v small{font-size:1rem;color:var(--muted);font-weight:600}
+.amount .n{margin-top:6px;color:var(--muted);font-size:.9rem}
+.alt{margin-top:18px;font-size:.9rem;color:var(--muted);line-height:1.6}
+.urg{margin-top:14px;color:var(--red);font-size:.84rem;font-weight:500}
+
+.who{background:var(--yes);border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-size:.88rem;font-weight:600;color:var(--accent);margin-bottom:14px}
+.inc{list-style:none;text-align:left;margin-top:18px}
+.price.pop{position:relative;border:2px solid var(--accent2);box-shadow:0 10px 30px rgba(242,138,30,.25);padding-top:42px}
+.ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--accent2);color:var(--on-accent2);font-weight:700;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 18px;border-radius:100px;white-space:nowrap}
+.inc li{padding:8px 0;font-size:.94rem;line-height:1.5}
+.inc .d{color:var(--muted);font-size:.86rem}
+footer{padding:36px 22px 24px;text-align:center;font-size:.78rem;color:var(--muted);border-top:1px solid var(--border);line-height:1.7}
+footer .hand{font-size:1.3rem;color:var(--accent);display:block;margin-bottom:6px}
+
+#sticky{position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--bar);backdrop-filter:blur(8px);border-top:1px solid var(--border);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;transform:translateY(100%);transition:transform .35s}
+#sticky.on{transform:translateY(0)}
+#sticky .cta{margin:0;flex:1;padding:14px 18px;font-size:.92rem}
+#sticky .st{font-size:.72rem;color:var(--muted);text-align:right;min-width:92px}
+#sticky .st b{display:block;color:var(--accent);font-size:.95rem}
+button.cta{border:0;cursor:pointer}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(5,8,18,.78);display:flex;align-items:flex-end;justify-content:center}
+.modal[hidden],.view[hidden]{display:none}
+.sheet{position:relative;width:100%;max-width:560px;max-height:92vh;overflow:auto;background:var(--card);border:1px solid var(--border);border-radius:20px 20px 0 0;padding:26px 22px calc(26px + env(safe-area-inset-bottom,0px))}
+@media (min-width:600px){.modal{align-items:center}.sheet{border-radius:20px}}
+.x{position:absolute;top:8px;right:14px;background:none;border:0;color:var(--muted);font-size:2rem;cursor:pointer;line-height:1}
+.sheet h3{font-size:1.4rem;padding-right:30px}
+.msub{margin:8px 0 18px;color:var(--muted);font-size:.94rem;line-height:1.5}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:.84rem;font-weight:600;margin-bottom:6px;line-height:1.4}
+.fld input,.fld select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:13px 14px;font:inherit;font-size:1rem}
+.fld.bad input,.fld.bad select{border-color:var(--red)}
+.ferr{color:var(--red);font-size:.86rem;margin:4px 0 0}
+.view{padding:64px 0}
+.view .tk{text-align:center}
+.view p{color:var(--muted);line-height:1.6;margin-top:14px}
+.view p.small{font-size:.85rem}
+body.thanks main,body.thanks #sticky{display:none}
+#garantir{scroll-margin-top:52px}
+.guar{background:var(--yes);border:2px solid var(--gold);border-radius:16px;padding:24px 22px;margin-top:20px;text-align:center}
+.guar .gi{font-size:2rem}
+.guar h3{font-size:1.2rem;text-transform:uppercase;color:var(--gold);margin:8px 0 10px}
+.guar p{color:var(--text);line-height:1.6;font-size:.98rem}
+@media (prefers-reduced-motion:reduce){#ticker .track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="ticker"><div class="track">
+  <span>Aulas presenciais</span><span>Segunda a sexta · 18h30 às 20h30</span><span>Semba e kizomba</span><span>Vagas limitadas</span>
+  <span>Aulas presenciais</span><span>Segunda a sexta · 18h30 às 20h30</span><span>Semba e kizomba</span><span>Vagas limitadas</span>
+</div></div>
+
+<main id="lp">
+<!-- HERO -->
+<section class="hero"><div class="container">
+  <div class="badge">Aulas presenciais · Luanda</div>
+
+  <!-- Para pôr o vídeo: substituir este bloco por <div class="video"><video controls playsinline poster="" src="..."></video></div> -->
+  <div class="video"><div class="play"></div><span class="lbl">[VÍDEO: O NOSSO MÉTODO EM 2 MINUTOS]</span></div>
+
+  <h1 class="headline">Aprende a dançar várias músicas de <span class="accent">semba e kizomba</span> sem errar os passos em 30 dias — ou devolvemos o teu dinheiro.</h1>
+  <p class="sub">Cinco aulas por semana, com o Método Pé Sem Chumbo, e professores a corrigir-te na hora, vais dançar semba e kizomba com elegância e confiança.</p>
+
+  <a href="#garantir" class="cta">Quero a minha vaga</a>
+
+  <div class="prog">
+    <div class="bar"><i></i></div>
+    <p>Restam <b class="ph">[X] vagas</b> na turma deste mês</p>
+  </div>
+
+  <div class="pills">
+    <div class="pill"><span>🕕</span> 18h30 às 20h30</div>
+    <div class="pill"><span>📅</span> Segunda a sexta</div>
+    <div class="pill"><span>📍</span> Estrada direita da Samba, passadeira da Sunset</div>
+    <div class="pill warn"><span>⚠️</span> Vagas limitadas · 100% presencial</div>
+  </div>
+</div></section>
+
+<!-- MÉTODO -->
+<section><div class="container">
+  <div class="eyebrow">O método</div>
+  <h2 class="title">Como funciona o nosso método pé sem chumbo:</h2>
+
+  <div class="card"><div class="num">01</div><h3>Aprende o ritmo e a postura</h3>
+    <p>Aprende a acompanhar o ritmo da música e a posicionar correctamente o corpo para dançar Semba e Kizomba.</p></div>
+  <div class="card"><div class="num">02</div><h3>Memoriza os movimentos</h3>
+    <p>Aprende os passos um de cada vez. Com a prática e a repetição, vais conseguir executar os movimentos com mais facilidade.</p></div>
+  <div class="card"><div class="num">03</div><h3>Dança ao som de diferentes músicas</h3>
+    <p>Pratica os movimentos em várias músicas e com diferentes parceiros, para ganhares confiança e saberes dançar fora da sala de aula.</p></div>
+</div></section>
+
+<!-- DEPOIMENTOS -->
+<section><div class="container">
+  <h2 class="title">O que as pessoas dizem sobre as aulas:</h2>
+  <p class="lead">Estes são alguns depoimentos de alunos que começaram do zero, tal como tu.</p>
+
+  <!-- Vídeos: trocar cada .vid por <video controls playsinline src="..."></video> -->
+  <div class="tgrid">
+    <div class="vid"><div class="play"></div><span>[VÍDEO DE DEPOIMENTO 1]</span></div>
+    <div class="vid"><div class="play"></div><span>[VÍDEO DE DEPOIMENTO 2]</span></div>
+    <div class="vid"><div class="play"></div><span>[VÍDEO DE DEPOIMENTO 3]</span></div>
+    <div class="vid"><div class="play"></div><span>[VÍDEO DE DEPOIMENTO 4]</span></div>
+  </div>
+</div></section>
+
+<!-- PARA QUEM -->
+<section><div class="container">
+  
+  <h2 class="title">Estas aulas não são para todos.</h2>
+
+  <div class="fit no"><h4>Não é para ti <span>se</span></h4><ul>
+    <li><b>−</b> Queres aprender sem nunca praticar</li>
+    <li><b>−</b> Preferes ficar sentado a ter vergonha de errar</li>
+    <li><b>−</b> Queres dançar bem de um dia para o outro</li>
+    <li><b>−</b> Não queres dançar com outras pessoas</li>
+  </ul></div>
+
+  <div class="fit yes"><h4>É para ti <span>se</span></h4><ul>
+    <li><b>✓</b> Nunca dançaste e achas que tens pé de chumbo</li>
+    <li><b>✓</b> Já danças, mas queres aperfeiçoar a técnica e dançar com mais elegância</li>
+    <li><b>✓</b> Vais a festas e ficas sentado enquanto os outros dançam</li>
+    <li><b>✓</b> Já tentaste aprender com vídeos e não saíste do sítio</li>
+    <li><b>✓</b> Tens um casamento ou um evento e queres dançar à vontade</li>
+    <li><b>✓</b> Queres uma turma presencial, com professores a corrigir-te</li>
+    <li><b>✓</b> Queres dançar semba e kizomba com confiança, a par</li>
+  </ul></div>
+</div></section>
+
+<!-- PREÇO / CTA FINAL -->
+<section id="garantir"><div class="container">
+  <div class="eyebrow">Passos &amp; Retrocessos — Academia de Dança</div>
+  <h2 class="title">Entra na próxima turma e começa a dançar de verdade.</h2>
+
+  <div class="guar">
+    <div class="gi">🛡️</div>
+    <h3>Garantia de 30 dias sem risco</h3>
+    <p>Se cumprires o plano, tiveres frequência nas aulas e não aprenderes a dançar várias músicas, devolvemos 100% do teu investimento.</p>
+  </div>
+
+  <div class="price pop">
+    <span class="ribbon">⭐ Mais vendido</span>
+    <span class="tag">Plano Básico</span>
+    <div class="amount"><div class="v">20.000 Kz <small>/ mês</small></div><div class="n">Presencial · 5 dias por semana · vagas limitadas</div></div>
+    <ul class="inc">
+      <li>✅ <b>Aulas presenciais, 5 dias por semana</b><br><span class="d">De segunda a sexta, das 18h30 às 20h30, no nosso espaço.</span></li>
+      <li>✅ <b>Método Pé Sem Chumbo</b><br><span class="d">Ritmo e postura, movimentos e músicas, pela ordem certa e sem saltar etapas.</span></li>
+      <li>✅ <b>Professores a corrigir-te na hora</b><br><span class="d">Para não repetires o erro até ele ficar vício.</span></li>
+      <li>✅ <b>Prática a par em todas as aulas</b><br><span class="d">Para dançares com confiança com qualquer pessoa.</span></li>
+      <li>✅ <b>Grupo privado no WhatsApp</b><br><span class="d">Com vídeos dos passos aprendidos na aula.</span></li>
+    </ul>
+
+    <button type="button" class="cta" data-plan="basico">Quero garantir a minha vaga</button>
+
+    <div class="prog"><div class="bar"><i></i></div><p>Restam <b class="ph">[X] vagas</b> na turma deste mês</p></div>
+
+    
+    </div>
+
+  <div class="price">
+    <span class="tag">Plano Intensivo</span>
+    <div class="who">💃 Plano para quem já sabe dançar</div>
+    <div class="amount"><div class="v">44.900 Kz <small>/ 15 dias</small></div><div class="n">Presencial · acompanhamento exclusivo</div></div>
+    <ul class="inc">
+      <li>✅ Acompanhamento exclusivo de um professor</li>
+      <li>✅ 15 dias de aprendizagem intensiva</li>
+      <li>✅ Parceira para acompanhar as tuas práticas</li>
+      <li>✅ Combinações de passadas para brilhar na pista de dança</li>
+      <li>✅ Prática com diferentes músicas</li>
+    </ul>
+    <button type="button" class="cta" data-plan="intensivo">Quero o plano intensivo</button>
+  </div>
+
+  <div class="price">
+    <span class="tag">Plano ao Domicílio</span>
+    <div class="amount"><div class="v">97.000 Kz <small>/ até 2 pessoas</small></div><div class="n">Aulas na tua residência · 7 dias intensivos</div></div>
+    <ul class="inc">
+      <li>✅ Um professor particular</li>
+      <li>✅ 7 dias de aulas intensivas na tua residência</li>
+      <li>✅ Plano de aulas para dançares várias músicas com qualquer pessoa</li>
+      <li>✅ 4 aulas bónus na nossa escola para praticares e consolidares o que aprendeste</li>
+      <li>✅ Acesso ao curso gravado de Semba Básico</li>
+    </ul>
+    <button type="button" class="cta" data-plan="domicilio">Quero o plano ao domicílio</button>
+  </div>
+</div></section>
+
+</main>
+
+<!-- OBRIGADO: QUALIFICADOS -->
+<section class="view" id="v-ok" hidden><div class="container tk">
+  <div class="badge">Inscrição recebida</div>
+  <h1 class="headline">Já estás quase na turma<span id="wa-nome"></span>.</h1>
+  <p>Falta só um passo: clica em continuar no WhatsApp para fechares a inscrição com a nossa equipa.</p>
+  <a id="wa-go" href="https://wa.me/244934699441" class="cta">Continuar no WhatsApp</a>
+</div></section>
+
+<!-- OBRIGADO: NÃO QUALIFICADOS -->
+<section class="view" id="v-no" hidden><div class="container tk">
+  <div class="badge">Obrigado pelo teu interesse</div>
+  <h1 class="headline">Recebemos as tuas respostas.</h1>
+  <p>Pelo que nos disseste, ainda não conseguimos encaixar-te nesta turma. Não é um “não” para sempre: segue o nosso Instagram para saberes quando abrirem novas turmas.</p>
+  <button type="button" class="cta" id="back">Voltar à página</button>
+</div></section>
+
+<footer>
+  <span class="hand">Mais que passos, é conexão!</span>
+  Passos &amp; Retrocessos — Academia de Dança<br>
+  Estrada direita da Samba, passadeira da Sunset · Luanda<br>
+  Segunda a sexta · 18h30 às 20h30
+</footer>
+
+<div id="sticky">
+  <a href="#garantir" class="cta">Garantir vaga</a>
+  <div class="st"><b>18h30</b>às 20h30</div>
+</div>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="sheet">
+    <button type="button" class="x" id="mx" aria-label="Fechar">×</button>
+    <h3 id="mt">Faz a tua inscrição</h3>
+    <p class="msub">Responde a estas perguntas rápidas. Demora menos de 1 minuto.</p>
+    <form id="f" novalidate>
+      <div class="fld"><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" placeholder="O teu nome" autocomplete="name"></div>
+      <div class="fld"><label for="tel">Número de WhatsApp</label><input id="tel" name="tel" type="tel" placeholder="+244 9XX XXX XXX" autocomplete="tel"></div>
+      <div class="fld"><label for="idade">Idade</label><select id="idade" name="idade"><option value="">Escolhe uma opção</option><option>Menos de 18</option><option>18 a 24</option><option>25 a 34</option><option>35 a 44</option><option>45 ou mais</option></select></div>
+      <div class="fld"><label for="luanda">Moras em Luanda?</label><select id="luanda" name="luanda"><option value="">Escolhe uma opção</option><option>Sim</option><option>Não</option></select></div>
+      <div class="fld"><label for="transporte">Que meio de transporte usas para vir às aulas?</label><select id="transporte" name="transporte"><option value="">Escolhe uma opção</option><option>Táxi</option><option>Carro próprio</option><option>Carro da empresa</option><option>Outro</option></select></div>
+      <div class="fld"><label for="morada">Morada / bairro</label><input id="morada" name="morada" type="text" placeholder="Ex.: Talatona, Kilamba…" autocomplete="street-address"></div>
+      <div class="fld"><label for="trabalha">Actualmente, qual é a tua principal actividade?</label><select id="trabalha" name="trabalha"><option value="">Escolhe uma opção</option><option>Trabalho por conta de outrem</option><option>Trabalho por conta própria</option><option>Tenho o meu próprio negócio</option><option>Sou estudante</option><option>Neste momento, não estou a trabalhar</option></select></div>
+      <div class="fld"><label for="horario">Consegues vir às aulas, de segunda a sexta, das 18h30 às 20h30?</label><select id="horario" name="horario"><option value="">Escolhe uma opção</option><option>Sim, todos os dias</option><option>Alguns dias</option><option>Não consigo</option></select></div>
+      <div class="fld"><label for="danca">Já dançaste semba ou kizomba?</label><select id="danca" name="danca"><option value="">Escolhe uma opção</option><option>Nunca</option><option>Um pouco</option><option>Já danço e quero aperfeiçoar</option></select></div>
+      <div class="fld"><label for="plano">Plano que queres</label><select id="plano" name="plano"><option value="">Escolhe uma opção</option><option value="basico">Plano Básico · 20.000 Kz/mês</option><option value="intensivo">Plano Intensivo · 44.900 Kz/15 dias (para quem já dança)</option><option value="domicilio">Plano ao Domicílio · 97.000 Kz</option></select></div>
+      <p class="ferr" id="ferr" hidden>Preenche os campos assinalados.</p>
+      <button type="submit" class="cta">Enviar inscrição</button>
+    </form>
+  </div>
+</div>
+<script>
+(function(){
+var WA='244934699441';
+var PL={basico:'Plano Básico (20.000 Kz/mês)',intensivo:'Plano Intensivo (44.900 Kz, 15 dias)',domicilio:'Plano ao Domicílio (97.000 Kz, até 2 pessoas)'};
+function $(i){return document.getElementById(i)}
+var modal=$('modal'),f=$('f'),timer=null,E=f.elements;
+
+/* sticky bar */
+var sb=$('sticky'),h=document.querySelector('.hero');
+new IntersectionObserver(function(es){es.forEach(function(e){sb.classList.toggle('on',!e.isIntersecting)})},{threshold:0}).observe(h);
+
+/* modal */
+function openM(plan){if(plan&&PL[plan])E.plano.value=plan;modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){E.nome.focus()},60)}
+function closeM(){modal.hidden=true;document.body.style.overflow=''}
+document.querySelectorAll('[data-plan]').forEach(function(b){b.addEventListener('click',function(){openM(b.getAttribute('data-plan'))})});
+$('mx').addEventListener('click',closeM);
+modal.addEventListener('click',function(e){if(e.target===modal)closeM()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeM()});
+
+/* REGRAS DE QUALIFICAÇÃO (editar aqui) */
+function qualificado(d){
+  if(d.luanda!=='Sim')return false;      /* não vive em Luanda */
+  if(['Trabalho por conta de outrem','Trabalho por conta própria','Tenho o meu próprio negócio'].indexOf(d.trabalha)<0)return false; /* não trabalha (estudante ou sem actividade) */
+  if(d.transporte==='Táxi')return false; /* apanha táxi */
+  return true;
+}
+
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var req=['nome','tel','idade','luanda','transporte','morada','trabalha','horario','danca','plano'],d={},bad=false;
+  ['nome','tel','idade','luanda','transporte','morada','trabalha','horario','danca','plano'].forEach(function(n){d[n]=E[n].value.trim()});
+  req.forEach(function(n){
+    var ok=!!d[n];
+    if(n==='tel')ok=d.tel.replace(/\D/g,'').length>=9;
+    E[n].parentNode.classList.toggle('bad',!ok);
+    if(!ok)bad=true;
+  });
+  $('ferr').hidden=!bad;
+  if(bad)return;
+  var q=qualificado(d);
+  var msg='Olá! Quero fazer a minha inscrição na Passos & Retrocessos.\n\n'
+    +'Plano: '+PL[d.plano]+'\nNome: '+d.nome+'\nWhatsApp: '+d.tel+'\nIdade: '+d.idade
+    +'\nMoro em Luanda: '+d.luanda+'\nTransporte: '+d.transporte+'\nMorada: '+d.morada+'\nActividade principal: '+d.trabalha
+    +'\nDisponível 18h30–20h30: '+d.horario+'\nJá dançou: '+d.danca;
+  var url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+  closeM();
+  if(q){
+    $('wa-nome').textContent=d.nome?', '+d.nome.split(' ')[0]:'';
+    $('wa-go').href=url;
+    location.hash='obrigado-qualificado';
+  }else{
+    location.hash='obrigado-nao-qualificado';
+  }
+});
+
+/* páginas de obrigado (rotas por #) */
+function route(){
+  var hh=location.hash.slice(1),ok=hh==='obrigado-qualificado',no=hh==='obrigado-nao-qualificado';
+  document.body.classList.toggle('thanks',ok||no);
+  $('v-ok').hidden=!ok;$('v-no').hidden=!no;
+  if(ok||no)window.scrollTo(0,0);
+  if(!ok&&timer){clearTimeout(timer);timer=null}
+}
+window.addEventListener('hashchange',route);route();
+$('back').addEventListener('click',function(){location.hash=''});
+})();
+</script>
+</body>
+</html>
